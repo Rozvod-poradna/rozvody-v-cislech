@@ -49,7 +49,7 @@ Aktuální čísla s grafy: https://www.rozvod-poradna.cz/rozvody-v-cislech
 
 Čísla vycházejí ze souhrnných dat více než 24 000 lidí, kteří si od března 2020 připravili rozvod online na Rozvod-poradna.cz. Zhruba 70 % z nich se rozvádí smluveně. Data doplňují statistiku Českého statistického úřadu o údaje, které úřad nezveřejňuje.
 
-Typickou hodnotou se rozumí medián: polovina případů je nad ním, polovina pod ním. U výživného se počítají částky, které rodiče sami zadali, bez předvyplněných 2 000 Kč. Rok 2026 zahrnuje leden až listopad. Skupiny s méně než 30 případy se neuvádějí.
+Typickou hodnotou se rozumí medián: polovina případů je nad ním, polovina pod ním. U výživného se počítají částky, které rodiče sami zadali, bez předvyplněných 2 000 Kč. Rok 2026 zahrnuje leden až listopad. Skupiny s méně než 30 případy se neuvádějí. Ceny roku 2026 jsou přepočtené podle inflace Českého statistického úřadu, ostatní částky jsou v korunách daného roku.
 
 ## Tabulky
 
@@ -67,14 +67,14 @@ Měsíční částka na jedno dítě, na které se rodiče při rozvodu dohodli.
 
 **Výživné na dítě po letech**
 
-| Rok | Medián | Průměr | Podíl částek od 5 000 Kč výš | Počet případů |
-|---|---|---|---|---|
-| 2021 | 3 500 Kč | 4 659 Kč | 30,1 % | 465 |
-| 2022 | 4 000 Kč | 4 601 Kč | 42,7 % | 480 |
-| 2023 | 4 000 Kč | 4 907 Kč | 42,9 % | 802 |
-| 2024 | 4 500 Kč | 5 257 Kč | 48,9 % | 796 |
-| 2025 | 5 000 Kč | 5 453 Kč | 54,4 % | 1 026 |
-| 2026 (leden až listopad) | 5 000 Kč | 5 517 Kč | 55,4 % | 377 |
+| Rok | Medián | Medián v cenách roku 2026 | Průměr | Podíl částek od 5 000 Kč výš | Počet případů |
+|---|---|---|---|---|---|
+| 2021 | 3 500 Kč | 4 800 Kč | 4 659 Kč | 30,1 % | 465 |
+| 2022 | 4 000 Kč | 4 700 Kč | 4 601 Kč | 42,7 % | 480 |
+| 2023 | 4 000 Kč | 4 300 Kč | 4 907 Kč | 42,9 % | 802 |
+| 2024 | 4 500 Kč | 4 700 Kč | 5 257 Kč | 48,9 % | 796 |
+| 2025 | 5 000 Kč | 5 100 Kč | 5 453 Kč | 54,4 % | 1 026 |
+| 2026 (leden až listopad) | 5 000 Kč | 5 000 Kč | 5 517 Kč | 55,4 % | 377 |
 
 **Výživné na dítě 2025 a 2026 spojeně**
 
@@ -476,6 +476,6 @@ Figures on divorce in Czechia that official statistics do not publish: agreed ch
 
 ## Methodology
 
-The figures come from aggregate data on more than 24,000 people who have prepared their divorce online at Rozvod-poradna.cz since March 2020; about 70% are agreed divorces. They complement official statistics with data the Czech Statistical Office does not publish. Maintenance figures cover amounts parents entered themselves, excluding the pre-filled CZK 2,000. The year 2026 covers January to November. Groups under 30 cases are not shown. Detailed tables above are in Czech.
+The figures come from aggregate data on more than 24,000 people who have prepared their divorce online at Rozvod-poradna.cz since March 2020; about 70% are agreed divorces. They complement official statistics with data the Czech Statistical Office does not publish. Maintenance figures cover amounts parents entered themselves, excluding the pre-filled CZK 2,000. The year 2026 covers January to November. Groups under 30 cases are not shown. Prices of 2026 are converted using Czech Statistical Office inflation; other amounts are in crowns of the given year. Detailed tables above are in Czech.
 
 CC BY 4.0. Credit: Rozvod-poradna.cz, Rozvody v číslech (Czech divorces in numbers), as of 2026-12-08, https://www.rozvod-poradna.cz/rozvody-v-cislech
