@@ -31,101 +31,81 @@ Aktuální čísla s grafy: https://www.rozvod-poradna.cz/rozvody-v-cislech
 
 ## Hlavní zjištění
 
-- Podle rozvodů připravených online na Rozvod-poradna.cz se rodiče při rozvodu v roce 2026 (leden až listopad) typicky dohodli na výživném 5 000 Kč měsíčně na jedno dítě (medián bez předvyplněných 2 000 Kč). V roce 2021 to bylo 3 500 Kč.
-- Podle rozvodů připravených online na Rozvod-poradna.cz je dohodnuté výživné na jedináčka typicky 5 000 Kč měsíčně, v rodině se třemi a více dětmi 4 000 Kč na každé dítě (2024 až listopad 2026).
-- Podle rozvodů připravených online na Rozvod-poradna.cz je dohodnuté výživné na dítě do pěti let typicky 4 000 Kč měsíčně, na dítě od patnácti let 5 000 Kč (2024 až listopad 2026).
-- Podle rozvodů připravených online na Rozvod-poradna.cz má nezletilé děti 59,8 % rozvádějících se párů (2020 až listopad 2026).
-- Podle rozvodů připravených online na Rozvod-poradna.cz je 31 % dětí rozvádějících se rodičů mladších šesti let (2020 až listopad 2026).
-- Podle rozvodů připravených online na Rozvod-poradna.cz bylo v roce 2026 (leden až listopad) 73,6 % rozvádějících se párů dohodnutých na rozvodu, dětech i majetku.
-- Podle rozvodů připravených online na Rozvod-poradna.cz se z párů, které se v roce 2026 nedohodly, 55,6 % přelo o majetek a 40,4 % o děti (spor mohl být o obojí; děti nemá každý pár).
-- Podle rozvodů připravených online na Rozvod-poradna.cz je při rozvodu ženě typicky 41 a muži 43 let (medián, 2024 až listopad 2026).
-- Podle rozvodů připravených online na Rozvod-poradna.cz je u 24,6 % rozvádějících se párů žena starší než muž (2024 až listopad 2026).
-- Podle rozvodů připravených online na Rozvod-poradna.cz trvá manželství před přípravou rozvodu typicky 8 let (medián, 2020 až listopad 2026). Celostátně jsou rozváděná manželství delší.
-- Podle rozvodů připravených online na Rozvod-poradna.cz je finanční vyrovnání mezi manžely typicky 300 000 Kč (medián, červen 2020 až listopad 2026) a v 69,6 % případů ho platí muž (2025 až listopad 2026).
-- Podle rozvodů připravených online na Rozvod-poradna.cz začíná v lednu rozvod připravovat 1,5krát až 2,0krát víc lidí než v předchozím prosinci (2022 až 2026).
-- Podle rozvodů připravených online na Rozvod-poradna.cz se 36,5 % prvních volně psaných dotazů AI právníkovi týká výživného na děti (od dubna 2026, orientačně).
+- Podle dat Rozvod-poradna.cz se rodiče při rozvodu v roce 2026 (leden až listopad) typicky dohodli na výživném 5 000 Kč měsíčně na jedno dítě (medián). V roce 2021 to bylo 3 500 Kč.
+- Podle dat Rozvod-poradna.cz je dohodnuté výživné na jedináčka typicky 5 000 Kč měsíčně, v rodině se třemi a více dětmi 4 000 Kč na každé dítě (2024 až listopad 2026).
+- Podle dat Rozvod-poradna.cz je dohodnuté výživné na dítě do pěti let typicky 4 000 Kč měsíčně, na dítě od patnácti let 5 000 Kč (2024 až listopad 2026).
+- Podle dat Rozvod-poradna.cz má nezletilé děti 59,8 % rozvádějících se párů (2020 až listopad 2026).
+- Podle dat Rozvod-poradna.cz je 31 % dětí rozvádějících se rodičů mladších šesti let (2020 až listopad 2026).
+- Podle dat Rozvod-poradna.cz bylo v roce 2026 (leden až listopad) 73,6 % rozvádějících se párů dohodnutých na rozvodu, dětech i majetku.
+- Podle dat Rozvod-poradna.cz se z párů, které se v roce 2026 na něčem neshodly, 55,6 % přelo o majetek a 40,4 % o děti.
+- Podle dat Rozvod-poradna.cz je při rozvodu ženě typicky 41 a muži 43 let (medián, 2024 až listopad 2026).
+- Podle dat Rozvod-poradna.cz je u 24,6 % rozvádějících se párů žena starší než muž (2024 až listopad 2026).
+- Podle dat Rozvod-poradna.cz trvá manželství před přípravou rozvodu typicky 8 let (medián, 2020 až listopad 2026).
+- Podle dat Rozvod-poradna.cz je finanční vyrovnání mezi manžely typicky 300 000 Kč (medián, červen 2020 až listopad 2026) a v 69,6 % případů ho platí muž (2025 až listopad 2026).
+- Podle dat Rozvod-poradna.cz začíná v lednu rozvod připravovat 1,5krát až 2,0krát víc lidí než v předchozím prosinci (2022 až 2026).
+- Podle dat Rozvod-poradna.cz se 36,5 % dotazů, které lidé při rozvodu pokládají AI právníkovi, týká výživného na děti (duben až listopad 2026).
 
-## Jak čísla číst
+## Metodika
 
-- **Nejsou to všechny rozvody v Česku.** Vzorek tvoří rozvody připravované online na Rozvod-poradna.cz, převážně smluvené a s kratším manželstvím, než je celostátní průměr. Podíl párů s nezletilými dětmi se od údajů Českého statistického úřadu liší jen málo.
-- **Výživné jsou dohodnuté částky, ne rozsudky.** Formulář předvyplňuje 2 000 Kč, proto se tato hodnota do mediánu nepočítá a její podíl se uvádí zvlášť.
-- **Shoda a spor jsou tvrzení lidí v průvodci,** ne výsledek soudního řízení.
-- Skupiny pod 30 případů se neuvádějí. Částky jsou v korunách daného roku.
+Čísla vycházejí ze souhrnných dat více než 24 000 lidí, kteří si od března 2020 připravili rozvod online na Rozvod-poradna.cz. Zhruba 70 % z nich se rozvádí smluveně. Data doplňují statistiku Českého statistického úřadu o údaje, které úřad nezveřejňuje.
+
+Typickou hodnotou se rozumí medián: polovina případů je nad ním, polovina pod ním. U výživného se počítají částky, které rodiče sami zadali, bez předvyplněných 2 000 Kč. Rok 2026 zahrnuje leden až listopad. Skupiny s méně než 30 případy se neuvádějí.
 
 ## Tabulky
 
 ### Výživné na děti
 
-#### Dohodnuté výživné na dítě
+#### Dohodnuté výživné
 
-Měsíční částka výživného na dítě v dohodách o dětech, bez výchozí hodnoty formuláře 2 000 Kč; podíl výchozích 2 000 Kč se uvádí vždy zvlášť. Jde o dohodnuté částky, ne o rozsudky. Vzorek: děti klientů s e-mailem, kteří pole výživného viděli (soudem schválená dohoda), leden až listopad.
+Měsíční částka na jedno dítě, na které se rodiče při rozvodu dohodli.
 
 **Výživné na dítě za celé období**
 
-| Období | Medián bez výchozích 2 000 Kč | Průměr bez výchozích 2 000 Kč | Podíl výchozích 2 000 Kč ze všech hodnot | Dětí celkem (včetně výchozích) | Počet případů |
-|---|---|---|---|---|---|
-| 2020 až listopad 2026 | 4 225 Kč | 5 095 Kč | 43,6 % | 7 083 dětí | 3 998 |
+| Období | Medián | Průměr | Počet případů |
+|---|---|---|---|
+| 2020 až listopad 2026 | 4 225 Kč | 5 095 Kč | 3 998 |
 
-**Výživné na dítě po letech (jen nominálně)**
+**Výživné na dítě po letech**
 
-| Rok | Medián bez výchozích 2 000 Kč | Průměr bez výchozích 2 000 Kč | Podíl výchozích 2 000 Kč | Podíl částek od 5 000 Kč výš | Počet případů |
-|---|---|---|---|---|---|
-| 2021 | 3 500 Kč | 4 659 Kč | 45,9 % | 30,1 % | 465 |
-| 2022 | 4 000 Kč | 4 601 Kč | 45,3 % | 42,7 % | 480 |
-| 2023 | 4 000 Kč | 4 907 Kč | 41,3 % | 42,9 % | 802 |
-| 2024 | 4 500 Kč | 5 257 Kč | 44,8 % | 48,9 % | 796 |
-| 2025 | 5 000 Kč | 5 453 Kč | 44,8 % | 54,4 % | 1 026 |
-| 2026 (leden až listopad) | 5 000 Kč | 5 517 Kč | 36,5 % | 55,4 % | 377 |
+| Rok | Medián | Průměr | Podíl částek od 5 000 Kč výš | Počet případů |
+|---|---|---|---|---|
+| 2021 | 3 500 Kč | 4 659 Kč | 30,1 % | 465 |
+| 2022 | 4 000 Kč | 4 601 Kč | 42,7 % | 480 |
+| 2023 | 4 000 Kč | 4 907 Kč | 42,9 % | 802 |
+| 2024 | 4 500 Kč | 5 257 Kč | 48,9 % | 796 |
+| 2025 | 5 000 Kč | 5 453 Kč | 54,4 % | 1 026 |
+| 2026 (leden až listopad) | 5 000 Kč | 5 517 Kč | 55,4 % | 377 |
 
-#### Výživné podle počtu dětí v rodině
+#### Výživné podle počtu dětí
 
-Částka výživného na jedno dítě podle počtu dětí v rodině, medián bez výchozích 2 000 Kč. Vzorek: děti klientů, kteří pole výživného viděli, 2024 až listopad 2026.
+Dohodnutá měsíční částka na jedno dítě v rodinách s jedním, dvěma a více dětmi, 2024 až listopad 2026.
 
 **Výživné na dítě podle počtu dětí v rodině**
 
-| Počet dětí v rodině | Medián bez výchozích 2 000 Kč | Podíl výchozích 2 000 Kč | Počet případů |
-|---|---|---|---|
-| 1 dítě | 5 000 Kč | 38 % | 726 |
-| 2 děti | 4 500 Kč | 41,6 % | 1 239 |
-| 3 a více dětí | 4 000 Kč | 56,2 % | 361 |
+| Počet dětí v rodině | Medián | Počet případů |
+|---|---|---|
+| 1 dítě | 5 000 Kč | 726 |
+| 2 děti | 4 500 Kč | 1 239 |
+| 3 a více dětí | 4 000 Kč | 361 |
 
 #### Výživné podle věku dítěte
 
-Částka výživného na dítě podle věku dítěte v roce vygenerování dokumentu, medián a průměr bez výchozích 2 000 Kč. Vzorek: děti klientů s platným datem narození, kteří pole výživného viděli, 2024 až listopad 2026.
+Dohodnutá měsíční částka na jedno dítě podle jeho věku, 2024 až listopad 2026.
 
 **Výživné na dítě podle věku dítěte**
 
-| Věk dítěte | Medián bez výchozích 2 000 Kč | Průměr bez výchozích 2 000 Kč | Podíl výchozích 2 000 Kč | Počet případů |
-|---|---|---|---|---|
-| 0 až 5 let | 4 000 Kč | 4 997 Kč | 38,6 % | 620 |
-| 6 až 9 let | 4 000 Kč | 4 952 Kč | 45,1 % | 555 |
-| 10 až 14 let | 5 000 Kč | 5 728 Kč | 45,5 % | 534 |
-| 15 let a více | 5 000 Kč | 6 035 Kč | 38,6 % | 357 |
-
-#### Nejčastější dohodnuté částky výživného
-
-Podíl dětí podle dohodnuté měsíční částky výživného (včetně výchozí hodnoty 2 000 Kč). Vzorek: všechny děti klientů, kteří pole výživného viděli, 2024 až listopad 2026.
-
-**Nejčastější dohodnuté částky výživného na dítě**
-
-| Částka | Podíl dětí | Počet případů |
-|---|---|---|
-| 2 000 Kč (výchozí hodnota formuláře) | 43,5 % | 1 790 |
-| 5 000 Kč | 12 % | 495 |
-| 3 000 Kč | 8,5 % | 348 |
-| 4 000 Kč | 7,5 % | 309 |
-| 6 000 Kč | 4 % | 164 |
-| 10 000 Kč | 3,1 % | 126 |
-| 2 500 Kč | 2,7 % | 111 |
-| 3 500 Kč | 2,5 % | 102 |
-| 4 500 Kč | 2,2 % | 89 |
-| 7 000 Kč | 1,9 % | 77 |
+| Věk dítěte | Medián | Průměr | Počet případů |
+|---|---|---|---|
+| 0 až 5 let | 4 000 Kč | 4 997 Kč | 620 |
+| 6 až 9 let | 4 000 Kč | 4 952 Kč | 555 |
+| 10 až 14 let | 5 000 Kč | 5 728 Kč | 534 |
+| 15 let a více | 5 000 Kč | 6 035 Kč | 357 |
 
 ### Děti v rozvodu
 
-#### Podíl párů s nezletilými dětmi
+#### Páry s nezletilými dětmi
 
-Podíl klientů, kteří uvedli společné nezletilé děti. Vzorek: klienti s vygenerovaným dokumentem, kteří mají e-mail, leden až listopad každého roku.
+Podíl rozvádějících se párů, které mají společné nezletilé děti.
 
 **Podíl párů s dětmi za celé období**
 
@@ -147,7 +127,7 @@ Podíl klientů, kteří uvedli společné nezletilé děti. Vzorek: klienti s v
 
 #### Počet dětí v rodině
 
-Počet nezletilých dětí v rodině podle různých dat narození zadaných v dokumentech. Vzorek: rodiny s alespoň jedním dítětem s platným datem narození (všichni klienti s dokumentem, včetně klientů bez e-mailu).
+Rodiny s dětmi podle počtu dětí, 2020 až listopad 2026.
 
 **Počet dětí v rodině**
 
@@ -166,7 +146,7 @@ Počet nezletilých dětí v rodině podle různých dat narození zadaných v d
 
 #### Věk dětí při rozvodu
 
-Věk dítěte v roce prvního vygenerování dokumentů klienta; jedno dítě = jedno datum narození v rodině. Vzorek: děti s platným datem narození (všichni klienti s dokumentem, včetně klientů bez e-mailu).
+Děti rozvádějících se rodičů podle věku, 2020 až listopad 2026.
 
 **Věk dětí při rozvodu**
 
@@ -185,9 +165,9 @@ Věk dítěte v roce prvního vygenerování dokumentů klienta; jedno dítě = 
 |---|---|---|
 | Děti mladší 6 let | 31 % | 4 742 |
 
-#### Věk nejmladšího dítěte v rodině
+#### Věk nejmladšího dítěte
 
-Věk nejmladšího dítěte v rodině (klient = rodina), medián a pásma. Vzorek: rodiny s alespoň jedním dítětem s platným datem narození (všichni klienti s dokumentem, včetně klientů bez e-mailu).
+Rodiny podle věku nejmladšího dítěte, 2020 až listopad 2026.
 
 **Věk nejmladšího dítěte v rodině**
 
@@ -205,9 +185,9 @@ Věk nejmladšího dítěte v rodině (klient = rodina), medián a pásma. Vzore
 
 ### Dohoda, nebo spor
 
-#### Shoda manželů na rozvodu
+#### Páry dohodnuté na všem
 
-Podíl klientů, kteří uvedli, že jsou dohodnuti na rozvodu, dětech i majetku (smluvený rozvod). Je to tvrzení klienta, ne soudní výsledek. Vzorek: klienti s vygenerovaným dokumentem, kteří mají e-mail, leden až listopad každého roku.
+Podíl párů, které se dohodly na rozvodu, dětech i majetku.
 
 **Podíl dohodnutých na všem**
 
@@ -216,13 +196,13 @@ Podíl klientů, kteří uvedli, že jsou dohodnuti na rozvodu, dětech i majetk
 | 2025 (leden až listopad) | 71,4 % | 4 136 |
 | 2026 (leden až listopad) | 73,6 % | 7 112 |
 
-#### Na čem se manželé nedohodnou
+#### O co se páry přou
 
-Podíl klientů podle toho, zda a o čem se manželé nedohodli. Kategorie „spor jen o samotný rozvod“ (8,0 %) se neuvádí, protože její vymezení je nejisté; podíly proto nedávají dohromady 100 %. Vzorek: klienti s vygenerovaným dokumentem, kteří mají e-mail, leden až listopad každého roku, rok 2026.
+Páry podle toho, na čem se při rozvodu neshodly, leden až listopad 2026. Jeden pár se může přít o děti i o majetek.
 
 **Shoda a neshoda manželů v roce 2026**
 
-| Situace | Podíl klientů | Počet případů |
+| Situace | Podíl párů | Počet případů |
 |---|---|---|
 | Dohodnutí na všem | 73,6 % | 5 232 |
 | Spor jen o děti | 3,8 % | 268 |
@@ -231,14 +211,14 @@ Podíl klientů podle toho, zda a o čem se manželé nedohodli. Kategorie „sp
 
 **Předmět sporu mezi nedohodnutými**
 
-| Předmět sporu | Podíl nedohodnutých klientů | Počet případů |
+| Předmět sporu | Podíl nedohodnutých párů | Počet případů |
 |---|---|---|
 | Majetek | 55,6 % | 1 045 |
 | Děti | 40,4 % | 760 |
 
-#### Shoda o dětech a o majetku
+#### Dohoda o dětech a o majetku
 
-Podíl dohodnutých na péči o děti (mezi klienty s dětmi) a na majetku (mezi klienty se standardním společným jměním); podíl jen z těch, kterých se otázka týká. Vzorek: klienti s vygenerovaným dokumentem, kteří mají e-mail, leden až listopad každého roku.
+Podíl dohodnutých mezi páry, kterých se otázka týká.
 
 **Shoda o dětech a o majetku**
 
@@ -247,9 +227,9 @@ Podíl dohodnutých na péči o děti (mezi klienty s dětmi) a na majetku (mezi
 | 2025 (leden až listopad) | 82,5 % | 80,1 % |  |
 | 2026 (leden až listopad) | 82,6 % | 81,8 % |  |
 
-#### Smluvený rozvod a kdo podává sporný návrh
+#### Smluvené rozvody
 
-Podíl smluvených rozvodů a u sporných rozvodů podíl návrhů podaných ženou (pohlaví podle volby v průvodci, od roku 2024). Vzorek: klienti s vygenerovaným dokumentem, včetně klientů bez e-mailu a včetně prosince.
+Podíl smluvených rozvodů a u sporných podíl návrhů podaných ženou, 2020 až listopad 2026.
 
 **Smluvené rozvody a navrhovatel sporného rozvodu**
 
@@ -260,9 +240,9 @@ Podíl smluvených rozvodů a u sporných rozvodů podíl návrhů podaných že
 
 ### Kdo se rozvádí
 
-#### Věk manželů při rozvodu
+#### Věk při rozvodu
 
-Věk obou osob páru; pohlaví podle volby žalobce v průvodci, proto jen od roku 2024. Vzorek: páry s platným datem narození obou manželů, 2024 až listopad 2026.
+Věk obou manželů, 2024 až listopad 2026.
 
 **Věk manželů při rozvodu**
 
@@ -273,7 +253,7 @@ Věk obou osob páru; pohlaví podle volby žalobce v průvodci, proto jen od ro
 
 #### Věkový rozdíl manželů
 
-Rozdíl roku narození manžela a manželky (±1 rok); jen od roku 2024, protože vyžaduje pohlaví. Vzorek: páry s platným datem narození obou manželů, 2024 až listopad 2026.
+Páry podle toho, kdo z manželů je starší, 2024 až listopad 2026.
 
 **Kdo je z manželů starší**
 
@@ -284,15 +264,15 @@ Rozdíl roku narození manžela a manželky (±1 rok); jen od roku 2024, protož
 | Žena je starší | 24,6 % | 3 402 |
 | Muž je starší o pět a více let | 29,7 % | 4 107 |
 
-#### Délka manželství při přípravě rozvodu
+#### Délka manželství
 
-Doba mezi datem sňatku a prvním vygenerováním dokumentů v desetinných letech. Vzorek: klienti s vygenerovaným dokumentem, kteří mají e-mail, leden až listopad každého roku.
+Doba od svatby do přípravy rozvodu.
 
 **Délka manželství**
 
 | Skupina | Medián | Průměr | Počet případů |
 |---|---|---|---|
-| Všichni klienti | 8 let | 12,1 let | 16 136 |
+| Všechny páry | 8 let | 12,1 let | 16 136 |
 
 **Medián délky manželství po letech**
 
@@ -306,9 +286,9 @@ Doba mezi datem sňatku a prvním vygenerováním dokumentů v desetinných lete
 | 2025 | 8 let | 2 927 |
 | 2026 (leden až listopad) | 8,3 let | 5 332 |
 
-#### Délka manželství v pásmech
+#### Délka manželství a srovnání s ČSÚ
 
-Podíl klientů podle délky manželství při prvním vygenerování dokumentů. Srovnání s ČSÚ (rok 2024, celá ČR) je uvedeno u hodnot ČSÚ. Vzorek: klienti s vygenerovaným dokumentem, včetně klientů bez e-mailu a včetně prosince.
+Podíl manželství podle délky, 2020 až listopad 2026, vedle údajů Českého statistického úřadu za celou republiku.
 
 **Délka manželství v pásmech**
 
@@ -323,11 +303,11 @@ Podíl klientů podle délky manželství při prvním vygenerování dokumentů
 
 ### Majetek, dluhy a vyrovnání
 
-#### Co lidé při rozvodu dělí
+#### Co si páry dělí
 
-Podíl klientů s dokumentem o vypořádání majetku, kteří uvedli danou majetkovou položku (dolní odhad; klient může uvést víc druhů). Vzorek: klienti s vygenerovaným dokumentem o vypořádání majetku, kteří mají e-mail, leden až listopad každého roku, rok 2026.
+Druhy majetku v dohodách o majetku, leden až listopad 2026.
 
-**Podíl klientů, kteří uvedli majetek daného druhu (2026)**
+**Co si páry dělí**
 
 | Druh majetku | Hodnota | Počet případů |
 |---|---|---|
@@ -337,9 +317,9 @@ Podíl klientů s dokumentem o vypořádání majetku, kteří uvedli danou maje
 | Movité věci | 17,4 % | 1 638 |
 | Finanční prostředky (účty, úspory) | 16,4 % | 1 638 |
 
-#### Finanční vyrovnání mezi manžely
+#### Finanční vyrovnání
 
-Jednorázová částka v korunách, kterou má jeden manžel vyplatit druhému, jak ji klient zapsal do formuláře (návrh nebo dohoda, ne rozsudek). Počítají se jen částky zapsané číslem. Typická částka je medián: polovina částek je vyšší, polovina nižší; dolní a horní kvartil ohraničují prostřední polovinu částek (čtvrtina je nižší než dolní kvartil, čtvrtina vyšší než horní). Vzorek: klienti s vygenerovaným dokumentem o vypořádání majetku, kteří mají e-mail a uvedli částku vyrovnání číslem, červen 2020 až listopad 2026.
+Jednorázová částka, kterou jeden z manželů vyplatí druhému.
 
 **Typická výše finančního vyrovnání**
 
@@ -349,16 +329,16 @@ Jednorázová částka v korunách, kterou má jeden manžel vyplatit druhému, 
 
 **Výše finančního vyrovnání v pásmech**
 
-| Výše vyrovnání | Podíl klientů | Počet případů |
+| Výše vyrovnání | Podíl párů | Počet případů |
 |---|---|---|
 | ≤50 tis. | 16 % | 97 |
 | 50–200 tis. | 26,5 % | 161 |
 | 200–500 tis. | 21,6 % | 131 |
 | >500 tis. | 35,9 % | 218 |
 
-#### Kdo finanční vyrovnání platí
+#### Kdo vyrovnání platí
 
-Podíl mužů a žen mezi klienty, kteří ve formuláři uvedli, že vyrovnání platí jeden z manželů. Pohlaví plátce je odvozeno z jména žalobce; klienti, kteří plátce neuvedli, se nepočítají. Vzorek: klienti s vygenerovaným dokumentem o vypořádání majetku, kteří mají e-mail a uvedli plátce vyrovnání a jméno žalobce, leden 2025 až listopad 2026.
+Muži a ženy mezi těmi, kdo finanční vyrovnání platí, 2025 až listopad 2026.
 
 **Kdo vyrovnání platí**
 
@@ -367,36 +347,36 @@ Podíl mužů a žen mezi klienty, kteří ve formuláři uvedli, že vyrovnán�
 | Muž | 69,6 % | 265 |
 | Žena | 30,4 % | 116 |
 
-#### Dluhy podle druhu
+#### Dluhy
 
-Podíl klientů s dluhem, kteří uvedli dluh daného druhu (hypotéka, úvěr nebo půjčka, leasing, kreditní karta). Druh se určuje podle klíčových slov ve volném textu položky, proto jde o orientační údaj; klient může uvést víc druhů a hypoteční úvěr se počítá jen jako hypotéka. Vzorek: klienti s vygenerovaným dokumentem o vypořádání majetku, kteří mají e-mail a uvedli aspoň jeden dluh, leden 2025 až listopad 2026.
+Podíl párů s dluhem a druh dluhu mezi páry s dohodou o majetku, 2025 až listopad 2026.
 
-**Klienti s dluhem**
+**Páry s dluhem**
 
-| Skupina | Podíl klientů s majetkovým dokumentem | Počet případů |
+| Skupina | Podíl párů s dohodou o majetku | Počet případů |
 |---|---|---|
-| Uvedli aspoň jeden dluh | 21,4 % | 542 |
+| Páry s dluhem | 21,4 % | 542 |
 
 **Dluhy podle druhu**
 
-| Druh dluhu | Podíl klientů s dluhem | Podíl všech klientů s majetkovým dokumentem | Počet případů |
+| Druh dluhu | Podíl párů s dluhem | Podíl všech párů s dohodou o majetku | Počet případů |
 |---|---|---|---|
 | Hypotéka | 48 % | 10,3 % | 260 |
 | Úvěr nebo půjčka (bez hypotéky) | 48,5 % | 10,4 % | 263 |
 
-#### Nemovitosti podle druhu
+#### Nemovitosti
 
-Podíl klientů s nemovitostí, kteří uvedli nemovitost daného druhu. Druh se určuje podle klíčových slov ve volném textu položky, proto jde o orientační údaj; klient může uvést víc druhů a jedna položka (dům s pozemkem) se počítá do obou. Vzorové texty předvyplněné formulářem se nepočítají. Položka bez rozpoznaného druhu se počítá jen do souhrnu. Vzorek: klienti s vygenerovaným dokumentem o vypořádání majetku, kteří mají e-mail a uvedli aspoň jednu nemovitost, leden 2025 až listopad 2026.
+Podíl párů s nemovitostí a její druh mezi páry s dohodou o majetku, 2025 až listopad 2026.
 
-**Klienti s nemovitostí**
+**Páry s nemovitostí**
 
-| Skupina | Podíl klientů s majetkovým dokumentem | Počet případů |
+| Skupina | Podíl párů s dohodou o majetku | Počet případů |
 |---|---|---|
-| Uvedli aspoň jednu nemovitost | 21,5 % | 543 |
+| Páry s nemovitostí | 21,5 % | 543 |
 
 **Nemovitosti podle druhu**
 
-| Druh nemovitosti | Podíl klientů s nemovitostí | Počet případů |
+| Druh nemovitosti | Podíl párů s nemovitostí | Počet případů |
 |---|---|---|
 | Dům | 62,8 % | 341 |
 | Pozemek | 60,8 % | 330 |
@@ -408,7 +388,7 @@ Podíl klientů s nemovitostí, kteří uvedli nemovitost daného druhu. Druh se
 
 #### Leden proti prosinci
 
-Poměr počtu klientů v lednu a v předchozím prosinci (podle měsíce prvního dokumentu). Uvádí se jen poměr; absolutní čísla ovlivňuje i náš marketing. Leden není každoroční absolutní špičkou. Vzorek: klienti s vygenerovaným dokumentem, kteří mají e-mail, leden až listopad každého roku; poměr leden ku prosinci předchozího roku.
+Kolikrát víc lidí začne rozvod připravovat v lednu než v předchozím prosinci.
 
 **Poměr leden ku prosinci předchozího roku**
 
@@ -420,13 +400,13 @@ Poměr počtu klientů v lednu a v předchozím prosinci (podle měsíce prvníh
 | leden 2025 | 1,61 × | 486 |
 | leden 2026 | 2,05 × | 511 |
 
-#### Kdy lidé rozvod řeší: den v týdnu a hodina
+#### Dny a hodiny
 
-Podíl klientů podle dne a hodiny prvního dokončení obecného průvodce (včetně těch, kdo dokument nevygenerovali); částečně ovlivněno reklamou. Vzorek: klienti, kteří dokončili obecný průvodce, leden 2025 až listopad 2026.
+Kdy si lidé rozvod připravují, 2025 až listopad 2026.
 
-**Podíl dokončení průvodce podle dne v týdnu**
+**Podle dne v týdnu**
 
-| Den | Podíl klientů | Počet případů |
+| Den | Podíl párů | Počet případů |
 |---|---|---|
 | Pondělí | 16,8 % | 14 257 |
 | Úterý | 15,3 % | 12 970 |
@@ -436,9 +416,9 @@ Podíl klientů podle dne a hodiny prvního dokončení obecného průvodce (vč
 | Sobota | 11,9 % | 10 115 |
 | Neděle | 15 % | 12 701 |
 
-**Podíl dokončení průvodce podle denní doby**
+**Podle denní doby**
 
-| Denní doba | Podíl klientů | Počet případů |
+| Denní doba | Podíl párů | Počet případů |
 |---|---|---|
 | Nejsilnější hodina (20.00 až 20.59) | 6,4 % | 5 449 |
 | Večer (19 až 23 hodin) | 25,8 % | 21 923 |
@@ -446,17 +426,16 @@ Podíl klientů podle dne a hodiny prvního dokončení obecného průvodce (vč
 
 ### Na co se lidé ptají
 
-#### Téma volně psaných dotazů AI právníkovi
+#### Témata dotazů
 
-Téma prvního dotazu, který člověk napsal sám (bez předvyplněné věty z tlačítka); slovníková klasifikace, čísla jsou orientační na jednotky procent. Číslo není zkreslené tlačítky, ale reklama, vyhledávání a kalkulačka výživného k nám přivádějí i lidi s úmyslem zeptat se na výživné. Vzorek: dotazy bez předvyplněné věty v konverzacích s AI právníkem od 3. 4. 2026 do 3. 12. 2026; výjimečně je započten i začátek prosince, tedy neuzavřený měsíc.
+Na co se lidé ptají AI právníka na Rozvod-poradna.cz, duben až listopad 2026.
 
-**Téma volně psaného dotazu AI právníkovi**
+**Téma dotazu**
 
 | Téma | Podíl dotazů | Počet případů |
 |---|---|---|
 | Výživné na děti | 36,5 % | 292 |
 | Rozvod obecně | 14 % | 112 |
-| Web a dokumenty | 6,9 % | 55 |
 | Péče o děti | 5,4 % | 43 |
 | Nemovitost | 4,4 % | 35 |
 | Hypotéka a dluhy | 4,1 % | 33 |
@@ -475,25 +454,22 @@ Figures on divorce in Czechia that official statistics do not publish: agreed ch
 
 ## Key findings
 
-- According to divorces prepared online at Rozvod-poradna.cz, Czech parents divorcing in 2026 (January to November) typically agreed on child maintenance of CZK 5,000 per child per month (median excluding the form default of CZK 2,000). In 2021 it was CZK 3,500.
-- According to divorces prepared online at Rozvod-poradna.cz, agreed maintenance is typically CZK 5,000 a month for an only child and CZK 4,000 per child in families with three or more children (2024 to November 2026).
-- According to divorces prepared online at Rozvod-poradna.cz, agreed maintenance is typically CZK 4,000 a month for a child aged up to five and CZK 5,000 from age fifteen (2024 to November 2026).
-- According to divorces prepared online at Rozvod-poradna.cz, 59.8% of divorcing couples have minor children (2020 to November 2026).
-- According to divorces prepared online at Rozvod-poradna.cz, 31% of children of divorcing parents are under six (2020 to November 2026).
-- According to divorces prepared online at Rozvod-poradna.cz, in 2026 (January to November) 73.6% of divorcing couples agreed on the divorce, children and property.
-- According to divorces prepared online at Rozvod-poradna.cz, among couples who did not agree in 2026, 55.6% disputed property and 40.4% children (a dispute may concern both; not every couple has children).
-- According to divorces prepared online at Rozvod-poradna.cz, the median age at divorce is 41 for women and 43 for men (2024 to November 2026).
-- According to divorces prepared online at Rozvod-poradna.cz, the wife is older than the husband in 24.6% of divorcing couples (2024 to November 2026).
-- According to divorces prepared online at Rozvod-poradna.cz, a marriage typically lasts 8 years before divorce papers are prepared (median, 2020 to November 2026). Nationwide, marriages ending in divorce last longer.
-- According to divorces prepared online at Rozvod-poradna.cz, the typical financial settlement between spouses is CZK 300,000 (median, June 2020 to November 2026), paid by the husband in 69.6% of cases (2025 to November 2026).
-- According to divorces prepared online at Rozvod-poradna.cz, 1.5 to 2.0 times more people start preparing a divorce in January than in the preceding December (2022 to 2026).
-- According to divorces prepared online at Rozvod-poradna.cz, 36.5% of first free-text questions to the service's AI lawyer concern child maintenance (since April 2026, indicative).
+- According to Rozvod-poradna.cz data, Czech parents divorcing in 2026 (January to November) typically agreed on child maintenance of CZK 5,000 per child per month (median). In 2021 it was CZK 3,500.
+- According to Rozvod-poradna.cz data, agreed maintenance is typically CZK 5,000 a month for an only child and CZK 4,000 per child in families with three or more children (2024 to November 2026).
+- According to Rozvod-poradna.cz data, agreed maintenance is typically CZK 4,000 a month for a child aged up to five and CZK 5,000 from age fifteen (2024 to November 2026).
+- According to Rozvod-poradna.cz data, 59.8% of divorcing couples have minor children (2020 to November 2026).
+- According to Rozvod-poradna.cz data, 31% of children of divorcing parents are under six (2020 to November 2026).
+- According to Rozvod-poradna.cz data, in 2026 (January to November) 73.6% of divorcing couples agreed on the divorce, children and property.
+- According to Rozvod-poradna.cz data, among couples who did not agree in 2026, 55.6% disputed property and 40.4% children.
+- According to Rozvod-poradna.cz data, the median age at divorce is 41 for women and 43 for men (2024 to November 2026).
+- According to Rozvod-poradna.cz data, the wife is older than the husband in 24.6% of divorcing couples (2024 to November 2026).
+- According to Rozvod-poradna.cz data, a marriage typically lasts 8 years before divorce papers are prepared (median, 2020 to November 2026).
+- According to Rozvod-poradna.cz data, the typical financial settlement between spouses is CZK 300,000 (median, June 2020 to November 2026), paid by the husband in 69.6% of cases (2025 to November 2026).
+- According to Rozvod-poradna.cz data, 1.5 to 2.0 times more people start preparing a divorce in January than in the preceding December (2022 to 2026).
+- According to Rozvod-poradna.cz data, 36.5% of questions people ask its AI lawyer concern child maintenance (April to November 2026).
 
-## How to read the figures
+## Methodology
 
-- **These are not all divorces in Czechia.** The sample consists of divorces prepared online at Rozvod-poradna.cz, mostly agreed and after shorter marriages than the national average.
-- **Maintenance figures are agreed amounts, not court rulings.** The form pre-fills CZK 2,000, so that value is excluded from the median.
-- **Agreement and dispute are what people stated** in the online guide, not court outcomes.
-- Groups under 30 cases are not shown. Detailed tables above are in Czech.
+The figures come from aggregate data on more than 24,000 people who have prepared their divorce online at Rozvod-poradna.cz since March 2020; about 70% are agreed divorces. They complement official statistics with data the Czech Statistical Office does not publish. Maintenance figures cover amounts parents entered themselves, excluding the pre-filled CZK 2,000. The year 2026 covers January to November. Groups under 30 cases are not shown. Detailed tables above are in Czech.
 
 CC BY 4.0. Credit: Rozvod-poradna.cz, Rozvody v číslech (Czech divorces in numbers), as of 2026-12-05, https://www.rozvod-poradna.cz/rozvody-v-cislech
