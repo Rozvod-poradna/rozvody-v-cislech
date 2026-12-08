@@ -25,13 +25,13 @@ configs:
 
 Česky | [English below](#czech-divorces-in-numbers)
 
-Čísla o rozvodech v Česku, která úřední statistika nezveřejňuje: na kolik se rodiče dohodnou na výživném, jak staré jsou děti při rozvodu, o co se manželé přou a co si dělí. Vycházejí z rozvodů, které si lidé od března 2020 připravují online na Rozvod-poradna.cz. Stav k 5. 12. 2026.
+Čísla o rozvodech v Česku, která úřední statistika nezveřejňuje: na kolik se rodiče dohodnou na výživném, jak staré jsou děti při rozvodu, o co se manželé přou a co si dělí. Vycházejí z rozvodů, které si lidé od března 2020 připravují online na Rozvod-poradna.cz. Stav k 8. 12. 2026.
 
 Aktuální čísla s grafy: https://www.rozvod-poradna.cz/rozvody-v-cislech
 
 ## Hlavní zjištění
 
-- Podle dat Rozvod-poradna.cz se rodiče při rozvodu v roce 2026 (leden až listopad) typicky dohodli na výživném 5 000 Kč měsíčně na jedno dítě (medián). V roce 2021 to bylo 3 500 Kč.
+- Podle dat Rozvod-poradna.cz se rodiče při rozvodu v roce 2026 (leden až listopad) typicky dohodli na výživném 5 000 Kč měsíčně na jedno dítě (medián).
 - Podle dat Rozvod-poradna.cz je dohodnuté výživné na jedináčka typicky 5 000 Kč měsíčně, v rodině se třemi a více dětmi 4 000 Kč na každé dítě (2024 až listopad 2026).
 - Podle dat Rozvod-poradna.cz je dohodnuté výživné na dítě do pěti let typicky 4 000 Kč měsíčně, na dítě od patnácti let 5 000 Kč (2024 až listopad 2026).
 - Podle dat Rozvod-poradna.cz má nezletilé děti 59,8 % rozvádějících se párů (2020 až listopad 2026).
@@ -75,6 +75,12 @@ Měsíční částka na jedno dítě, na které se rodiče při rozvodu dohodli.
 | 2024 | 4 500 Kč | 5 257 Kč | 48,9 % | 796 |
 | 2025 | 5 000 Kč | 5 453 Kč | 54,4 % | 1 026 |
 | 2026 (leden až listopad) | 5 000 Kč | 5 517 Kč | 55,4 % | 377 |
+
+**Výživné na dítě 2025 a 2026 spojeně**
+
+| Období | Medián | Průměr | Podíl částek od 5 000 Kč výš | Počet případů |
+|---|---|---|---|---|
+| 2025 a 2026 (leden až listopad) | 5 000 Kč | 5 470 Kč | 54,7 % | 1 403 |
 
 #### Výživné podle počtu dětí
 
@@ -233,7 +239,7 @@ Podíl smluvených rozvodů a u sporných podíl návrhů podaných ženou, 2020
 
 **Smluvené rozvody a navrhovatel sporného rozvodu**
 
-| Ukazatel | Hodnota | Počet případů |
+| Údaj | Hodnota | Počet případů |
 |---|---|---|
 | Podíl smluvených rozvodů | 70,5 % | 24 290 |
 | Podíl návrhů podaných ženou u sporných rozvodů | 63,8 % | 4 658 |
@@ -442,7 +448,7 @@ Na co se lidé ptají AI právníka na Rozvod-poradna.cz, duben až listopad 202
 
 ## Licence a citace
 
-CC BY 4.0. Čísla smíte volně převzít s uvedením zdroje: Rozvod-poradna.cz, Rozvody v číslech, stav k 5. 12. 2026, https://www.rozvod-poradna.cz/rozvody-v-cislech
+CC BY 4.0. Čísla smíte volně převzít s uvedením zdroje: Rozvod-poradna.cz, Rozvody v číslech, stav k 8. 12. 2026, https://www.rozvod-poradna.cz/rozvody-v-cislech
 
 Soubory: `cisla.csv` (všechna čísla), `vety.jsonl` (hlavní zjištění česky a anglicky). Vydává Rozvod-poradna.cz, online služba pro přípravu rozvodových dokumentů. Související sada: [Rozvodové dokumenty z AI](https://huggingface.co/datasets/rozvod-poradna/rozvodove-dokumenty-z-ai).
 
@@ -450,11 +456,11 @@ Soubory: `cisla.csv` (všechna čísla), `vety.jsonl` (hlavní zjištění česk
 
 # Czech divorces in numbers
 
-Figures on divorce in Czechia that official statistics do not publish: agreed child maintenance, age of children, what spouses dispute and what they divide. They come from divorces prepared online at Rozvod-poradna.cz since March 2020. As of 2026-12-05. Current figures (in Czech): https://www.rozvod-poradna.cz/rozvody-v-cislech
+Figures on divorce in Czechia that official statistics do not publish: agreed child maintenance, age of children, what spouses dispute and what they divide. They come from divorces prepared online at Rozvod-poradna.cz since March 2020. As of 2026-12-08. Current figures (in Czech): https://www.rozvod-poradna.cz/rozvody-v-cislech
 
 ## Key findings
 
-- According to Rozvod-poradna.cz data, Czech parents divorcing in 2026 (January to November) typically agreed on child maintenance of CZK 5,000 per child per month (median). In 2021 it was CZK 3,500.
+- According to Rozvod-poradna.cz data, Czech parents divorcing in 2026 (January to November) typically agreed on child maintenance of CZK 5,000 per child per month (median).
 - According to Rozvod-poradna.cz data, agreed maintenance is typically CZK 5,000 a month for an only child and CZK 4,000 per child in families with three or more children (2024 to November 2026).
 - According to Rozvod-poradna.cz data, agreed maintenance is typically CZK 4,000 a month for a child aged up to five and CZK 5,000 from age fifteen (2024 to November 2026).
 - According to Rozvod-poradna.cz data, 59.8% of divorcing couples have minor children (2020 to November 2026).
@@ -472,4 +478,4 @@ Figures on divorce in Czechia that official statistics do not publish: agreed ch
 
 The figures come from aggregate data on more than 24,000 people who have prepared their divorce online at Rozvod-poradna.cz since March 2020; about 70% are agreed divorces. They complement official statistics with data the Czech Statistical Office does not publish. Maintenance figures cover amounts parents entered themselves, excluding the pre-filled CZK 2,000. The year 2026 covers January to November. Groups under 30 cases are not shown. Detailed tables above are in Czech.
 
-CC BY 4.0. Credit: Rozvod-poradna.cz, Rozvody v číslech (Czech divorces in numbers), as of 2026-12-05, https://www.rozvod-poradna.cz/rozvody-v-cislech
+CC BY 4.0. Credit: Rozvod-poradna.cz, Rozvody v číslech (Czech divorces in numbers), as of 2026-12-08, https://www.rozvod-poradna.cz/rozvody-v-cislech
